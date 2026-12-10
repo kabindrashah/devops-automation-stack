@@ -6,3 +6,9 @@ venv/
 .env
 *.pem
 *.key
+*.retry
+.vault_pass*
+vault_pass*
+*.pyc
+.coverage
+.venv/
